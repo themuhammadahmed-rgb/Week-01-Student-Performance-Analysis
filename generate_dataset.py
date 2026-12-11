@@ -12,3 +12,16 @@ assignment_marks = np.random.randint(0, 101, size=n)
 quiz_marks = np.random.randint(0, 101, size=n)
 midterm_marks = np.random.randint(0, 101, size=n)
 final_exam_marks = np.random.randint(0, 101, size=n)
+study_hours = np.random.randint(1, 11, size=n)
+
+df = pd.DataFrame({
+    'Student_ID': student_ids,
+    'Age': ages,
+    'Gender': genders,
+    'Attendance': attendance,
+    'Assignment_Marks': assignment_marks,
+    'Quiz_Marks': quiz_marks,
+    'Midterm_Marks': midterm_marks,
+    'Final_Exam_Marks': final_exam_marks,
+    'Study_Hours': study_hours
+})
