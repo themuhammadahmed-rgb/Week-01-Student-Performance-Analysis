@@ -19,6 +19,7 @@ student_names = []
 
 for i in student_ids:
     student_names.append(f"student_{i}")
+    
 
 df = pd.DataFrame({
     'Student_ID': student_ids,
@@ -32,3 +33,11 @@ df = pd.DataFrame({
     'Study_Hours': study_hours,
     'Student_Name': student_names
 })
+
+df["Total_Marks"] = (
+    df["Assignment_Marks"] +
+    df["Quiz_Marks"] +
+    df["Midterm_Marks"] +
+    df["Final_Exam_Marks"]
+)
+df["Average_Marks"] = df["Total_Marks"] / 4
