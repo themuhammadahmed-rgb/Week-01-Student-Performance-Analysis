@@ -9,7 +9,12 @@ ages = np.random.randint(18,26,size=n)
 genders = np.random.choice(['Male', 'Female'], size=n)
 attendance = np.random.randint(40, 101, size=n)
 study_hours = np.random.randint(1, 11, size=n)
+performance = 0.5 * (attendance / 100) + 0.5 * (study_hours / 10)
 
+noise = np.random.normal(0, 10, size=n)
+assignment_marks = np.round(
+    np.clip(performance * 100 + noise, 0, 100), 1
+)
 
 student_names = []
 
