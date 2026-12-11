@@ -13,6 +13,12 @@ quiz_marks = np.random.randint(0, 101, size=n)
 midterm_marks = np.random.randint(0, 101, size=n)
 final_exam_marks = np.random.randint(0, 101, size=n)
 study_hours = np.random.randint(1, 11, size=n)
+student_names = [f"student_{i}" for i in student_ids]
+
+student_names = []
+
+for i in student_ids:
+    student_names.append(f"student_{i}")
 
 df = pd.DataFrame({
     'Student_ID': student_ids,
@@ -23,5 +29,6 @@ df = pd.DataFrame({
     'Quiz_Marks': quiz_marks,
     'Midterm_Marks': midterm_marks,
     'Final_Exam_Marks': final_exam_marks,
-    'Study_Hours': study_hours
+    'Study_Hours': study_hours,
+    'Student_Name': student_names
 })
