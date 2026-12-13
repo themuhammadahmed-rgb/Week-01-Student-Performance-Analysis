@@ -55,4 +55,8 @@ df = pd.DataFrame({
 df.loc[2, "Assignment_Marks"] = np.nan
 df.loc[5, "Attendance_Percentage"] = np.nan
 
+df = pd.concat([df, df.iloc[[0]]], ignore_index=True)
+
+df.loc[10, "Assignment_Marks"] = 120
+
 df.to_csv("data/students_performance.csv", index=False)
