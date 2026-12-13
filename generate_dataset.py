@@ -52,4 +52,7 @@ df = pd.DataFrame({
     'Study_Hours_Per_Day': study_hours
 })
 
+df.loc[2, "Assignment_Marks"] = np.nan
+df.loc[5, "Attendance_Percentage"] = np.nan
+
 df.to_csv("data/students_performance.csv", index=False)
