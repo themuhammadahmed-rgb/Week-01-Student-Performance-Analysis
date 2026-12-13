@@ -52,10 +52,3 @@ df = pd.DataFrame({
     'Student_Name': student_names
 })
 
-df["Total_Marks"] = (
-    df["Assignment_Marks"] +
-    df["Quiz_Marks"] +
-    df["Midterm_Marks"] +
-    df["Final_Exam_Marks"]
-)
-df["Average_Marks"] = df["Total_Marks"] / 4
