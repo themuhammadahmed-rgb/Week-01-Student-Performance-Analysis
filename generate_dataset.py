@@ -41,14 +41,15 @@ for i in student_ids:
 
 df = pd.DataFrame({
     'Student_ID': student_ids,
+    'Student_Name': student_names,
     'Age': ages,
     'Gender': genders,
-    'Attendance': attendance,
+    'Attendance_Percentage': attendance,
     'Assignment_Marks': assignment_marks,
     'Quiz_Marks': quiz_marks,
     'Midterm_Marks': midterm_marks,
     'Final_Exam_Marks': final_exam_marks,
-    'Study_Hours': study_hours,
-    'Student_Name': student_names
+    'Study_Hours_Per_Day': study_hours
 })
 
+df.to_csv("data/students_performance.csv", index=False)
