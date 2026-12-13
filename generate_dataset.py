@@ -16,6 +16,15 @@ noise = np.random.normal(0, 10, size=n)
 assignment_marks = np.round(
     np.clip(performance * 100 + noise, 0, 100), 1
 )
+quiz_marks = np.round(
+    np.clip(performance * 100 + noise, 0, 100), 1
+)
+midterm_marks = np.round(
+    np.clip(performance * 100 + noise, 0, 100), 1
+)
+final_exam_marks = np.round(
+    np.clip(performance * 100 + noise, 0, 100), 1  
+)
 
 student_names = []
 
