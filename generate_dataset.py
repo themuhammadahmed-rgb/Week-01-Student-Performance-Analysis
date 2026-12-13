@@ -12,18 +12,25 @@ study_hours = np.random.randint(1, 11, size=n)
 
 performance = 0.5 * (attendance / 100) + 0.5 * (study_hours / 10)
 
+
 noise = np.random.normal(0, 10, size=n)
 assignment_marks = np.round(
     np.clip(performance * 100 + noise, 0, 100), 1
 )
+
+noise = np.random.normal(0, 10, size=n)
 quiz_marks = np.round(
     np.clip(performance * 100 + noise, 0, 100), 1
 )
+
+noise = np.random.normal(0, 10, size=n)
 midterm_marks = np.round(
     np.clip(performance * 100 + noise, 0, 100), 1
 )
+
+noise = np.random.normal(0, 10, size=n)
 final_exam_marks = np.round(
-    np.clip(performance * 100 + noise, 0, 100), 1  
+    np.clip(performance * 100 + noise, 0, 100), 1
 )
 
 student_names = []
