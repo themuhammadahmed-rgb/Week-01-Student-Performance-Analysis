@@ -37,7 +37,6 @@ student_names = []
 
 for i in student_ids:
     student_names.append(f"student_{i}")
-    
 
 df = pd.DataFrame({
     'Student_ID': student_ids,
